@@ -35,3 +35,4 @@ class Solution:
             depth += (ch == "(") - (ch == ")")
             ans = max(ans, depth)
         return ans
+     
